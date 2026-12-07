@@ -204,19 +204,6 @@ export const ARTICLES: Article[] = [
       "Daily event tokens can be exchanged for the M8 draw which contains past championship skins.",
     ],
   },
-  {
-    slug: "epic-seven-ml-kayron-rerun",
-    gameSlug: "epic-seven",
-    gameName: "Epic Seven",
-    title: "Epic Seven: Moonlight Kayron Returns in the November Mystic Rotation",
-    excerpt: "Moonlight Kayron headlines the next Mystic rotation alongside two limited artifacts and the Guilty Gear collab rerun.",
-    date: "2026-10-20",
-    readMinutes: 3,
-    body: [
-      "Moonlight Kayron rotates into the Mystic Summon from November 6, followed by Belian and Landy in the second half of the month.",
-      "The Guilty Gear collab returns with Sol Badguy, Dizzy and Baiken on a limited banner with its own pity.",
-    ],
-  },
 ];
 
 export const getArticle = (slug: string) => ARTICLES.find((article) => article.slug === slug);

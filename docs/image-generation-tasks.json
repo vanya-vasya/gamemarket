@@ -47,16 +47,6 @@
       "order": 4
     },
     {
-      "id": "games/epic-seven",
-      "priority": 1,
-      "path": "public/images/games/epic-seven.webp",
-      "aspect_ratio": "4:3",
-      "target_size": "1600x1200",
-      "used_on": "Cover for 'Epic Seven': market tile, every listing card, game page hero, listing page hero, news fallback",
-      "prompt": "Premium digital key art for a gaming marketplace website. Original artwork only: no real game characters, no logos, no brand names, no letters, no numbers, no UI, no watermark. Anime-style fantasy RPG: a party of original heroes with ornate weapons standing on a floating sky island, celestial light rays, cel-shaded painterly look. Cinematic lighting, rich detail, clean composition with the main subject inside the central 70% of the frame (edges will be cropped to square on some screens). Keep the top-left and top-right corners uncluttered (badges overlay there). Harmonize with a light UI: include violet / magenta / indigo accent light (hex d946ef, a855f7, 6366f1). 2K resolution.",
-      "order": 5
-    },
-    {
       "id": "games/arknights-endfield",
       "priority": 1,
       "path": "public/images/games/arknights-endfield.webp",
@@ -825,16 +815,6 @@
       "used_on": "Article cover for /news/mlbb-m8-world-championship-skins (news list, home news block). If skipped, the game cover games/mobile-legends-bang-bang is used.",
       "prompt": "Premium digital key art for a gaming marketplace website. Original artwork only: no real game characters, no logos, no brand names, no letters, no numbers, no UI, no watermark. Editorial news illustration: an esports world-championship stage with a glowing trophy, confetti and stage lights, no text on screens. Cinematic lighting, rich detail, clean composition with the main subject inside the central 70% of the frame (edges will be cropped to square on some screens). Keep the top-left and top-right corners uncluttered (badges overlay there). Harmonize with a light UI: include violet / magenta / indigo accent light (hex d946ef, a855f7, 6366f1). 2K resolution.",
       "order": 82
-    },
-    {
-      "id": "news/epic-seven-ml-kayron-rerun",
-      "priority": 3,
-      "path": "public/images/news/epic-seven-ml-kayron-rerun.webp",
-      "aspect_ratio": "16:9",
-      "target_size": "1920x1080",
-      "used_on": "Article cover for /news/epic-seven-ml-kayron-rerun (news list, home news block). If skipped, the game cover games/epic-seven is used.",
-      "prompt": "Premium digital key art for a gaming marketplace website. Original artwork only: no real game characters, no logos, no brand names, no letters, no numbers, no UI, no watermark. Editorial news illustration: a moonlit anime swordsman with dark feathered wings standing on a gothic rooftop. Cinematic lighting, rich detail, clean composition with the main subject inside the central 70% of the frame (edges will be cropped to square on some screens). Keep the top-left and top-right corners uncluttered (badges overlay there). Harmonize with a light UI: include violet / magenta / indigo accent light (hex d946ef, a855f7, 6366f1). 2K resolution.",
-      "order": 83
     }
   ]
 }

@@ -90,20 +90,6 @@ export const GAMES: Game[] = [
     blurb: "The most played mobile MOBA with ranked seasons, squads and hundreds of skins.",
   },
   {
-    slug: "epic-seven",
-    name: "Epic Seven",
-    short: "E7",
-    platform: "Mobile",
-    genre: "Turn-based RPG",
-    levelLabel: "Rank",
-    servers: ["Global", "Asia", "Europe", "Korea"],
-    currency: "Skystones",
-    highlights: ["ML Kayron", "Arby", "Belian", "Landy", "ML Ken", "Rem"],
-    counts: { accounts: 2724, "hourly-services": 37 },
-    popular: true,
-    blurb: "Anime-style gacha RPG with deep PvP, guild wars and hundreds of heroes.",
-  },
-  {
     slug: "arknights-endfield",
     name: "Arknights: Endfield",
     short: "AE",
@@ -705,7 +691,6 @@ export const gamePalette = (slug: string) => {
 
 export const POPULAR_SEARCHES: { game: string; category: CategorySlug }[] = [
   { game: "efootball", category: "accounts" },
-  { game: "epic-seven", category: "accounts" },
   { game: "blood-strike", category: "accounts" },
   { game: "honkai-star-rail", category: "accounts" },
   { game: "the-seven-deadly-sins-grand-cross", category: "accounts" },
