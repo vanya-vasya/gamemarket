@@ -347,7 +347,6 @@ export const REVIEWS: Review[] = [
   { id: "r1", seller: "GameNews", buyer: "yuki_r", gameSlug: "genshin-impact", category: "accounts", rating: 5, text: "Account exactly as described, email changed within ten minutes. Second purchase from this seller.", daysAgo: 0 },
   { id: "r2", seller: "NovaBoost", buyer: "dmitri", gameSlug: "honkai-star-rail", category: "boosting", rating: 5, text: "MoC 12 cleared overnight with screenshots after every stage. Very professional.", daysAgo: 0 },
   { id: "r3", seller: "TopUpKing", buyer: "aisyah", gameSlug: "mobile-legends-bang-bang", category: "top-up", rating: 5, text: "Diamonds arrived in 4 minutes, cheaper than the in-game shop. Recommended.", daysAgo: 1 },
-  { id: "r4", seller: "Zone", buyer: "kenta", gameSlug: "epic-seven", category: "accounts", rating: 5, text: "Smooth delivery, seller answered all my questions before I paid.", daysAgo: 1 },
   { id: "r5", seller: "LunaStore", buyer: "marcos", gameSlug: "wuthering-waves", category: "accounts", rating: 4, text: "Great value starter account. Took a bit longer to deliver but everything matched.", daysAgo: 2 },
   { id: "r6", seller: "PixelVault", buyer: "lea", gameSlug: "fortnite", category: "accounts", rating: 5, text: "OG skins account with full access. Buyer protection made the whole thing stress-free.", daysAgo: 2 },
   { id: "r7", seller: "MythicDealer", buyer: "harun", gameSlug: "blood-strike", category: "accounts", rating: 5, text: "Mythic skins confirmed, login worked first try. Will buy again.", daysAgo: 3 },

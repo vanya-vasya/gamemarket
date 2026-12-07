@@ -8,12 +8,12 @@
 | Priority | Batch | Count | Why |
 |---|---|---|---|
 | P1 | Home hero + OG image | 2 | Visible on the first screen and in every social share |
-| P1 | Game covers (`games/*`) | 46 | One cover per game feeds the market tiles, **every** listing card, game and listing page heroes, and news fallbacks — the biggest visual impact per image |
+| P1 | Game covers (`games/*`) | 45 | One cover per game feeds the market tiles, **every** listing card, game and listing page heroes, and news fallbacks — the biggest visual impact per image |
 | P2 | Page heroes + 404 (`site/*`) | 4 | Seller, affiliate, about heroes and the 404 illustration |
 | P2 | Seller avatars (`sellers/*`) | 10 | Shown on every listing card and seller profile |
 | P2 | Merchant logo marks (`merchants/*`) | 6 | Coins merchants table |
-| P3 | News covers (`news/*`) | 15 | Optional — without them articles reuse the game cover automatically |
-| | **Total** | **83** | **68 required (P1+P2), 15 optional (P3)** |
+| P3 | News covers (`news/*`) | 14 | Optional — without them articles reuse the game cover automatically |
+| | **Total** | **82** | **68 required (P1+P2), 14 optional (P3)** |
 
 No per-listing images are needed: the catalog is generated and every listing card uses its game cover.
 
@@ -71,7 +71,6 @@ Acceptance per batch: `npm run build` succeeds; pages show the images (home: her
 | 2 | `site/og-default` | `public/images/site/og-default.webp` | 16:9 | 1920x1080 | Open Graph / social share image (all pages) |
 | 3 | `games/blood-strike` | `public/images/games/blood-strike.webp` | 4:3 | 1600x1200 | Cover for 'Blood Strike': market tile, every listing card, game page hero, listing page hero, news fallback |
 | 4 | `games/mobile-legends-bang-bang` | `public/images/games/mobile-legends-bang-bang.webp` | 4:3 | 1600x1200 | Cover for 'Mobile Legends: Bang Bang': market tile, every listing card, game page hero, listing page hero, news fallback |
-| 5 | `games/epic-seven` | `public/images/games/epic-seven.webp` | 4:3 | 1600x1200 | Cover for 'Epic Seven': market tile, every listing card, game page hero, listing page hero, news fallback |
 | 6 | `games/arknights-endfield` | `public/images/games/arknights-endfield.webp` | 4:3 | 1600x1200 | Cover for 'Arknights: Endfield': market tile, every listing card, game page hero, listing page hero, news fallback |
 | 7 | `games/genshin-impact` | `public/images/games/genshin-impact.webp` | 4:3 | 1600x1200 | Cover for 'Genshin Impact': market tile, every listing card, game page hero, listing page hero, news fallback |
 | 8 | `games/honkai-star-rail` | `public/images/games/honkai-star-rail.webp` | 4:3 | 1600x1200 | Cover for 'Honkai Star Rail': market tile, every listing card, game page hero, listing page hero, news fallback |
@@ -141,7 +140,7 @@ Acceptance per batch: `npm run build` succeeds; pages show the images (home: her
 | 67 | `merchants/cryptobridge` | `public/images/merchants/cryptobridge.webp` | 1:1 | 512x512 | Logo mark of merchant 'CryptoBridge' on /coins-merchants |
 | 68 | `merchants/sea-wallet` | `public/images/merchants/sea-wallet.webp` | 1:1 | 512x512 | Logo mark of merchant 'SEA Wallet' on /coins-merchants |
 
-### P3 — 15 images (news covers, optional)
+### P3 — 14 images (news covers, optional)
 
 | # | ID | Save to | Ratio | Size | Used on |
 |---|---|---|---|---|---|
@@ -159,7 +158,6 @@ Acceptance per batch: `npm run build` succeeds; pages show the images (home: her
 | 80 | `news/efootball-epic-italian-league-attackers` | `public/images/news/efootball-epic-italian-league-attackers.webp` | 16:9 | 1920x1080 | Article cover for /news/efootball-epic-italian-league-attackers (news list, home news block). If skipped, the game cover games/efootball is used. |
 | 81 | `news/wuthering-waves-2-8-phrolova-banner-guide` | `public/images/news/wuthering-waves-2-8-phrolova-banner-guide.webp` | 16:9 | 1920x1080 | Article cover for /news/wuthering-waves-2-8-phrolova-banner-guide (news list, home news block). If skipped, the game cover games/wuthering-waves is used. |
 | 82 | `news/mlbb-m8-world-championship-skins` | `public/images/news/mlbb-m8-world-championship-skins.webp` | 16:9 | 1920x1080 | Article cover for /news/mlbb-m8-world-championship-skins (news list, home news block). If skipped, the game cover games/mobile-legends-bang-bang is used. |
-| 83 | `news/epic-seven-ml-kayron-rerun` | `public/images/news/epic-seven-ml-kayron-rerun.webp` | 16:9 | 1920x1080 | Article cover for /news/epic-seven-ml-kayron-rerun (news list, home news block). If skipped, the game cover games/epic-seven is used. |
 
 ## 5. Subjects (per item, combine with prefix/suffix as described above)
 
@@ -170,8 +168,6 @@ Acceptance per batch: `npm run build` succeeds; pages show the images (home: her
 **3. `games/blood-strike`** (4:3) — Mobile battle-royale shooter: a lone operator in futuristic tactical gear sprinting across a neon-lit rooftop at dusk while a shrinking violet energy dome glows on the horizon, supply pods dropping, dynamic low angle.
 
 **4. `games/mobile-legends-bang-bang`** (4:3) — Fantasy MOBA arena: three stylized hero silhouettes clashing on a glowing jungle lane between ancient ruins, spell effects in magenta and indigo, a crystal turret in the background.
-
-**5. `games/epic-seven`** (4:3) — Anime-style fantasy RPG: a party of original heroes with ornate weapons standing on a floating sky island, celestial light rays, cel-shaded painterly look.
 
 **6. `games/arknights-endfield`** (4:3) — Sci-fi 3D RPG frontier: an industrial outpost with conveyor belts and energy pylons on an alien plateau under a violet twilight sky, a lone operator with a long rifle in the foreground.
 
@@ -326,6 +322,4 @@ Acceptance per batch: `npm run build` succeeds; pages show the images (home: her
 **81. `news/wuthering-waves-2-8-phrolova-banner-guide`** (16:9) — Editorial news illustration: a dark-coat warrior surrounded by purple sound waves over a dreamlike lost landscape, stormy sky.
 
 **82. `news/mlbb-m8-world-championship-skins`** (16:9) — Editorial news illustration: an esports world-championship stage with a glowing trophy, confetti and stage lights, no text on screens.
-
-**83. `news/epic-seven-ml-kayron-rerun`** (16:9) — Editorial news illustration: a moonlit anime swordsman with dark feathered wings standing on a gothic rooftop.
 
